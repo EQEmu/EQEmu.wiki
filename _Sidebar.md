@@ -93,7 +93,6 @@
 * [[Item Element Types]]
 * [[Item|Item Types]]
 * [[LDON Themes]]
-* [[Numhit|Numhit Types]]
 * [[Ornament|Ornament Types]]
 * [[Race|Race Types]]
 * [[Resist|Resist Types]]
@@ -137,5 +136,4 @@
 **[[Developer Info]]**
 * [[EQDictionary]]
 * [[Packet and OpCode Analysis]]
-* [[Per-Client Inventory Slots]]
 * [[Inventory Overhaul]]
