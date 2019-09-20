@@ -1,6 +1,6 @@
-**The EQEmu Wiki is currently being transitioned to [GitBook](https://eqemu.gitbook.io/server/).**
+**Please do not contribute changes to this wiki, as we currently document the project on the [EQEmu GitBook Wiki](https://eqemu.gitbook.io/server/)**.
 
-If you would like to contribute to the new wiki, please get in touch on [Discord](https://discord.gg/QHsm7CD).  Please do not contribute changes to this wiki while we move content.
+If you would like to contribute to the EQEmu GitBook Wiki, please get in touch on [Discord](https://discord.gg/QHsm7CD).
 
 ## Getting Started
 
