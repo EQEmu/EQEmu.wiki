@@ -35,3 +35,4 @@ Quest Scripts|https://github.com/ProjectEQ/projecteqquests
 Plugins|https://github.com/ProjectEQ/projecteqquests
 Maps|https://github.com/Akkadius/EQEmuMaps
 Installer Resources|https://github.com/Akkadius/EQEmuInstall
+ProjectEQ (PEQ) Database|http://edit.peqtgc.com/weekly/
