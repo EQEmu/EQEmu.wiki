@@ -1,0 +1,1 @@
+trying to install eqemu. not sure why im liked to a create new page wiki
