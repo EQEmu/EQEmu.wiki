@@ -1,1 +1,1 @@
-Docs http://docs.eqemu.io
+Docs http://docs.eqemu.dev
